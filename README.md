@@ -7,3 +7,5 @@ This Textpattern plugin saves com_connect form submissions in database and shows
 - Use the inbox in English or Finnish.
 
 So far kuo_com_db has been tested with Textpattern version 4.9.3, PHP version 8.3 and [com_connect](https://github.com/textpattern/com_connect) version 4.9.0.
+
+**Upgrading from v0.2?** Then backup your database and install v1.0.2 over the existing plugin. Do not delete v0.2 first.
